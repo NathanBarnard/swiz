@@ -1,0 +1,20 @@
+# Build
+build/
+out/
+
+# CMake
+CMakeUserPresets.json
+
+# Compiled objects
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# IDE / tooling
+.cache/
+.vs/
+.vscode/
+*.vcxproj.user
+compile_commands.json
